@@ -1,0 +1,30 @@
+{
+  "name": "codex-provider-switcher-native",
+  "private": true,
+  "version": "3.0.0-alpha.1",
+  "description": "Codex Provider Switcher for Windows with a Tauri dock and a separate offline demo",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build && node scripts/preview.mjs",
+    "tauri": "tauri",
+    "desktop": "tauri dev",
+    "desktop:build": "tauri build --no-bundle",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:preview": "node --test --test-concurrency=1 tests/preview.mjs tests/extra.mjs tests/race.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.8.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "playwright-core": "^1.62.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.exe
+/WebView2Loader.dll
+/Codex Provider Switcher - Windows x64.zip
+Edge Dock Preview.html
+*.log
+.baseline.json
+.build/
+.tools/
+.env
+.env.*
+!.env.example
+/.codex/
+/preferences.json
+/dock-position.json

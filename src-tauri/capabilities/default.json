@@ -1,0 +1,13 @@
+{
+  "identifier": "dock",
+  "description": "Only local dock windows may exchange dock state and listen for native events.",
+  "windows": [
+    "rail",
+    "flyout"
+  ],
+  "permissions": [
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "core:event:allow-emit-to"
+  ]
+}
